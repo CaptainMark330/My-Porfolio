@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Edmark Pogi — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Edmark  Mariano</h1>
+        <p class="tagline">IT Student | Aspiring Web Developer</p>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">
+          ☰
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero -->
+    <section id="home" class="section hero slide">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h2>Hi, I’m <span class="accent">Edmark</span></h2>
+          <p class="lead">I build clean, responsive web interfaces and practical tools — focused on performance,
+            simplicity, and maintainability.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <pre class="code-sample" aria-hidden="true">
+const hello = () =&gt; {
+  console.log("Hello from Edmark");
+};
+          </pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <div class="about-image">
+          <img src="244421957_383061840156080_3006745801714443279_n.jpg" alt="Edmark Mariano">
+        </div>
+        <div class="about-text">
+          <p>
+            I’m Edmark Mariano, an Information Technology student from the Polytechnic University of the Philippines
+            (PUP) passionate about coding and innovation, aiming to become a professional software engineer who builds
+            impactful and efficient digital solutions.
+          </p>
+
+          <div class="skills">
+            <h3>Languages & Tools</h3>
+            <div class="skills-logos">
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                <span>Python</span>
+              </div>
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C">
+                <span>C</span>
+              </div>
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                <span>Java</span>
+              </div>
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+                <span>C#</span>
+              </div>
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                <span>HTML</span>
+              </div>
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                <span>CSS</span>
+              </div>
+              <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                  alt="JavaScript">
+                <span>JavaScript</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="projects" class="section projects slide">
+      <div class="container">
+        <h3 class="section-title">Projects</h3>
+
+        <div class="project-grid">
+
+          <!-- Pokédex -->
+          <article class="project-card">
+            <img src="Pokedex.png" alt="Pokedex" />
+            <div class="card-body">
+              <h4>Pokedex</h4>
+              <p>A sleek Pokémon browser that fetches real-time data from the PokéAPI.</p>
+              <div class="card-actions">
+                <!-- Local preview page -->
+                <a class="btn small" href="pokedex.html">Preview</a>
+                <!-- Live GitHub Pages link -->
+                <a class="btn ghost small" href="https://edmarkpogi.github.io/pokedex/" target="_blank"
+                  rel="noopener">Live</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pusa Web -->
+          <article class="project-card">
+            <img src="Screenshot (947).png" alt="Pusa Web preview" />
+            <div class="card-body">
+              <h4>Pusa Web</h4>
+              <p>A responsive cat adoption site that blends design, warmth, and function.</p>
+              <div class="card-actions">
+                <!-- Local preview page -->
+                <a class="btn small" href="pusaweb.html">Preview</a>
+                <!-- GitHub repo -->
+                <a class="btn ghost small" href="https://github.com/edmarkpogi/pusaweb" target="_blank"
+                  rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Console Application -->
+          <article class="project-card">
+            <img src="Console.png" alt="Console App preview" />
+            <div class="card-body">
+              <h4>Console Application</h4>
+              <p>Interactive console application for beginners built with C#.</p>
+              <div class="card-actions">
+                <!-- Local preview page -->
+                <a class="btn small" href="consoleapp.html">Preview</a>
+                <!-- GitHub repo or documentation -->
+                <a class="btn ghost small" href="https://github.com/edmarkpogi/consoleapp" target="_blank"
+                  rel="noopener">Docs</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact slide">
+      <div class="container">
+        <h3 class="section-title">Contact</h3>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p>If you want to work together or ask about a project, send a message — I usually reply within a few days.
+            </p>
+            <a class="btn primary" href="mailto:edmarkpodi21@gmail.com?subject=Inquiry%20from%20Portfolio">Email Me</a>
+            <div class="contact-links">
+              <a href="https://github.com/edmarkpogi" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://linkedin.com/in/edmarkpogi" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+
+          <form class="contact-form" action="mailto:edmarkpodi21@gmail.com" method="get" enctype="text/plain">
+            <label>
+              <span class="sr">Your name</span>
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+
+            <label>
+              <span class="sr">Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+
+            <label>
+              <span class="sr">Message</span>
+              <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send</button>
+              <button type="reset" class="btn ghost">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 Edmark Pogi • Built with HTML, CSS, JavaScript</small>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Credits</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project preview modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Close preview">✕</button>
+      <h4 id="modalTitle"></h4>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <a id="modalLive" class="btn small ghost" href="#" target="_blank" rel="noopener">Open live</a>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
